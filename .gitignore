@@ -1,0 +1,15 @@
+# Python and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# virtual environment (thousands of files - never upload)
+.venv/
+venv/
+
+# local habit data
+*.db
+
+# portfolio PDFs are submitted separately (ZIP phase folders)
+*.pdf
+docs/
